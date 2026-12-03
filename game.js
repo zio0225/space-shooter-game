@@ -10,7 +10,7 @@ const images = {};
 let width = innerWidth, height = innerHeight, dpr = 1;
 let state = "menu", lastTime = 0, elapsed = 0, spawnClock = 0, shotClock = 0, fpsClock = 0, fpsFrames = 0;
 const bestScoreKey = "spaceShooterBest";
-// Keep scores saved by earlier versions of the game.
+
 const previousBest = localStorage.getItem(["nebula", "StrikeBest"].join(""));
 let score = 0, lives = 3, wave = 1, best = Number(localStorage.getItem(bestScoreKey) ?? previousBest ?? 0);
 let bullets = [], asteroids = [], particles = [], stars = [];
